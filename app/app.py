@@ -1634,7 +1634,7 @@ elif page == "Customer Prediction":
 
         for text_item in fig.texts:
             text_item.set_color("#E5E7EB")
-F
+
         # Menampilkan grafik
         buf = io.BytesIO()
 
