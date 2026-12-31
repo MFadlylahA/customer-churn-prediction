@@ -185,6 +185,10 @@ div[data-baseweb="input"] {
     box-shadow: none !important;
 }
 
+/* Sembunyikan tombol Share, Fork, Star, Edit, dan GitHub */
+div[data-testid="stToolbarActions"] {
+    display: none !important;
+}
 
 </style>
 """, unsafe_allow_html=True)
@@ -1630,7 +1634,7 @@ elif page == "Customer Prediction":
 
         for text_item in fig.texts:
             text_item.set_color("#E5E7EB")
-
+F
         # Menampilkan grafik
         buf = io.BytesIO()
 
