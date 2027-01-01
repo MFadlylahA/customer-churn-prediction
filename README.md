@@ -144,3 +144,9 @@ Halaman evaluasi menampilkan metrik performa, perbandingan algoritma, dan Confus
 ![Model Comparison](screenshot/performance/model-comparison.png)
 
 ![Confusion Matrix](screenshot/performance/confusion-matrix.png)
+
+## Live Demo
+
+Aplikasi Customer Churn Prediction dapat dicoba secara langsung melalui Streamlit Community Cloud.
+
+🚀 **[Buka Aplikasi Customer Churn Prediction](https://customer-churn-prediction-7ocmudtegamxcwrr4jv3om.streamlit.app/)**
