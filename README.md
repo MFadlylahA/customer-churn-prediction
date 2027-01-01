@@ -108,3 +108,39 @@ SHAP menjelaskan perilaku prediksi model, bukan membuktikan hubungan sebab-akiba
 ## Catatan
 
 Hasil prediksi merupakan estimasi berdasarkan pola pada data pelatihan dan bukan jaminan perilaku pelanggan di dunia nyata.
+
+## Tampilan Aplikasi
+
+### 1. Dashboard Analisis Pelanggan
+
+Dashboard menampilkan ringkasan pelanggan, distribusi churn, serta analisis berdasarkan jenis kontrak, layanan internet, dan lama berlangganan.
+
+![Dashboard Overview](screenshot/dashboard/dashboard-overview.png)
+
+![Distribusi Churn](screenshot/dashboard/churn-distribution.png)
+
+![Analisis Kontrak](screenshot/dashboard/churn-contract.png)
+
+![Analisis Internet](screenshot/dashboard/churn-internet.png)
+
+![Analisis Tenure](screenshot/dashboard/churn-tenure.png)
+
+### 2. Prediksi Customer Churn
+
+Pengguna dapat memasukkan informasi pelanggan untuk mendapatkan estimasi risiko berhenti berlangganan beserta penjelasan menggunakan SHAP.
+
+![Prediction Form](screenshot/prediction/prediction-form-overview.png)
+
+![Prediction Result](screenshot/prediction/prediction-result.png)
+
+![SHAP Explanation](screenshot/prediction/shap-explanation.png)
+
+### 3. Evaluasi Performa Model
+
+Halaman evaluasi menampilkan metrik performa, perbandingan algoritma, dan Confusion Matrix.
+
+![Model Performance](screenshot/performance/performance-model-overview.png)
+
+![Model Comparison](screenshot/performance/model-comparison.png)
+
+![Confusion Matrix](screenshot/performance/confusion-matrix.png)
